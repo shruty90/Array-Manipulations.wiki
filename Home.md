@@ -19,7 +19,7 @@ the algorithm identifies the zeros in the matrix and turns all elements lying in
 Two pre-defined integer arrays of length len1 and length len2 that result in one array of size(len1+len2) that is sorted in ascending order.  
 
 ####Item Price.CPP 
-Is  a simple Cpp program that accepts the item code and price for 5 items and outputs the largest item by price and the their total cost.  
+Is  a simple Cpp program that accepts the item code and price for 5 items and outputs the largest item by price and their total cost.  
 
  
 
